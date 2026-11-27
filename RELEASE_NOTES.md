@@ -2,7 +2,7 @@
 
 ## 1.0.0 (2026-11-27)
 
-This is the first public version, released with the submitted manuscript.
+This is the first public version, released together with the manuscript.
 
 ### Contents
 
